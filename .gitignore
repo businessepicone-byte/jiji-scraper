@@ -1,0 +1,8 @@
+__pycache__/
+.env
+output/
+.vscode/
+*.pyc
+.idea/
+.DS_Store
+*.csv
